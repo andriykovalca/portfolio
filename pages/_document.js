@@ -6,10 +6,6 @@ class MyDocument extends Document {
       <Html lang="en" crossOrigin="anonymous">
         <Head>
           <link
-            href="https://fonts.googleapis.com/css2?family=Roboto&display=optional"
-            rel="stylesheet"
-          />
-          <link
             rel="stylesheet"
             href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.14.0/devicon.min.css"
           />

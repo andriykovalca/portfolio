@@ -6,8 +6,8 @@ html,
 body {
   padding: 0;
   margin: 0;
-  line-height: 1.6;
-  font-size: 18px;
+  line-height: 1.65;
+  font-size: 16px;
 }
 
 * {
@@ -20,8 +20,33 @@ img {
 }
 
 h1,h2,h3,h4,h5,p,a,label,button,span {
-  font-family: 'Roboto', sans-serif;
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
   color: #4a4a4a;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading), -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2.75rem;
+  @media screen and (max-width: 992px) {
+    font-size: 2rem;
+  }
+}
+
+h2 {
+  font-size: 1.875rem;
+  @media screen and (max-width: 992px) {
+    font-size: 1.5rem;
+  }
+}
+
+h3 {
+  font-size: 1.25rem;
 }
 
 .rubine-text {
@@ -104,27 +129,100 @@ h1,h2,h3,h4,h5,p,a,label,button,span {
     text-align: center;
   }
   p {
-    font-size: 1.75rem;
-    text-align: justify;
+    font-size: 1.2rem;
+    max-width: 780px;
     @media screen and (max-width: 992px) {
-      font-size: 1.4rem;
+      font-size: 1.05rem;
     }
   }
 }
 
 .intro {
+  padding: 20px 0 40px 0;
   p {
-      font-size: 1.75rem;
-      text-align: justify;
-      
+      font-size: 1.25rem;
+      max-width: 720px;
+      @media screen and (max-width: 992px) {
+        font-size: 1.1rem;
+      }
   }
+}
 
-  
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 28px;
+  a {
+    font-size: 1.05rem;
+    font-weight: 500;
+  }
+}
+
+.homeSection {
+  padding: 40px 0;
+  h2 {
+    margin-bottom: 24px;
+  }
+}
+
+.focusGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  @media screen and (max-width: 992px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.focusCard {
+  padding: 28px 24px;
+  box-shadow: 0px 0px 20px 0px rgb(0 0 0 / 8%);
+  h3 {
+    margin-top: 0;
+  }
+  p {
+    margin-bottom: 0;
+    font-size: 0.95rem;
+  }
+}
+
+.stackContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.homeProjects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.sectionCta {
+  text-align: center;
+  margin-top: 16px;
+  a {
+    font-size: 1.05rem;
+    font-weight: 500;
+  }
+}
+
+.homeCta {
+  text-align: center;
+  padding: 40px 0 70px 0;
+  p {
+    font-size: 1.125rem;
+    @media screen and (max-width: 992px) {
+      font-size: 1.05rem;
+    }
+  }
 }
 
 
 .tech {
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 
 .projects {
@@ -141,11 +239,15 @@ h1,h2,h3,h4,h5,p,a,label,button,span {
 .project {
   padding: 35px 25px;
   h3 {
-      font-size: 1.5rem;
       margin-top: 0px;
+  }
+  p {
+      font-size: 0.95rem;
   }
   a {
       color: #4a4a4a;
+      font-size: 0.95rem;
+      font-weight: 500;
       text-decoration: none;
       margin-right: 20px;
       border-bottom: 2px solid #74A5D9;
@@ -157,30 +259,20 @@ h1,h2,h3,h4,h5,p,a,label,button,span {
   }
 }
 
-
-
-
-
-
-
-
-
 .contactme {
   p {
-    font-size: 3.5rem;
+    font-size: 1.5rem;
+    max-width: 780px;
     @media screen and (max-width: 992px) {
-      font-size: 1.4rem;
+      font-size: 1.15rem;
     }
   }
   .emailButton {
     background: none;
     border: none;
-    font-size: 3.5rem;
+    font-size: inherit;
     padding: 0;
     cursor: pointer;
-    @media screen and (max-width: 992px) {
-      font-size: 1.4rem;
-    }
   }
 }
 
@@ -212,6 +304,10 @@ h1,h2,h3,h4,h5,p,a,label,button,span {
         color: #FFFFFF;
     }
     
+  }
+  .focusCard {
+    box-shadow: none;
+    background: #1e1e1e;
   }
   .project {
     box-shadow: none;

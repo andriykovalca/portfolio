@@ -4,7 +4,7 @@ import ScrollAnimation from 'react-animate-on-scroll';
 
 const Project = (project) => {
     return (
-        <ScrollAnimation animateIn="fadeIn" offset={800}>
+        <ScrollAnimation animateIn="fadeIn" offset={20} duration={0.5} animateOnce>
             <div className='project'>
                 <div className="container">
                     <div className="description">

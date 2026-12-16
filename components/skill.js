@@ -1,10 +1,9 @@
-import Image from 'next/image'
 import skillStyles from './skillStyles.module.scss'
 
-const Skill = (skill) => {
+const Skill = ({ name, icon }) => {
     return (
-        <div className={skillStyles.skill}>
-            <i className={skill.icon}></i>
+        <div className={skillStyles.skill} title={name} aria-label={name}>
+            <i className={icon} aria-hidden="true"></i>
         </div>
     );
 }
