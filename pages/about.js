@@ -30,6 +30,32 @@ export default function about() {
         </p>
       </div>
 
+      <div className="skills">
+        <h2>My toolbox</h2>
+        <div className="container">
+          <Skill name="HTML5" icon="devicon-html5-plain"></Skill>
+          <Skill name="CSS3" icon="devicon-css3-plain"></Skill>
+          <Skill name="JavaScript" icon="devicon-javascript-plain"></Skill>
+          <Skill name="TypeScript" icon="devicon-typescript-plain"></Skill>
+          <Skill name="ReactJS" icon="devicon-react-original"></Skill>
+          <Skill name="NextJS" icon="devicon-nextjs-original"></Skill>
+          <Skill name="PHP" icon="devicon-php-plain"></Skill>
+          <Skill name="Gulp" icon="devicon-gulp-plain"></Skill>
+          <Skill name="Git" icon="devicon-git-plain"></Skill>
+          <Skill name="Apache" icon="devicon-apache-plain"></Skill>
+          <Skill name="Nginx" icon="devicon-nginx-original"></Skill>
+          <Skill name="Wordpress" icon="devicon-wordpress-plain"></Skill>
+          <Skill name="SASS" icon="devicon-sass-original"></Skill>
+          <Skill name="Webpack" icon="devicon-webpack-plain"></Skill>
+          <Skill name="NodeJS" icon="devicon-nodejs-plain"></Skill>
+          <Skill name="Docker" icon="devicon-docker-plain"></Skill>
+          <Skill name="DigitalOcean" icon="devicon-digitalocean-plain"></Skill>
+          <Skill name="SSH" icon="devicon-ssh-original"></Skill>
+          <Skill name="Vagrant" icon="devicon-vagrant-plain"></Skill>
+        </div>
+
+      </div>
+
       <div className='path'>
         <h2>My path</h2>
 
@@ -98,32 +124,6 @@ export default function about() {
           title="Definity"
           description="Senior Web Developer"
         />
-
-      </div>
-
-      <div className="skills">
-        <h2>My toolbox</h2>
-        <div className="container">
-          <Skill name="HTML5" icon="devicon-html5-plain"></Skill>
-          <Skill name="CSS3" icon="devicon-css3-plain"></Skill>
-          <Skill name="JavaScript" icon="devicon-javascript-plain"></Skill>
-          <Skill name="ReactJS" icon="devicon-react-original"></Skill>
-          <Skill name="NextJS" icon="devicon-nextjs-original"></Skill>
-          <Skill name="JQuery" icon="devicon-jquery-plain"></Skill>
-          <Skill name="PHP" icon="devicon-php-plain"></Skill>
-          <Skill name="Gulp" icon="devicon-gulp-plain"></Skill>
-          <Skill name="Git" icon="devicon-git-plain"></Skill>
-          <Skill name="Bootstrap" icon="devicon-bootstrap-plain"></Skill>
-          <Skill name="Apache" icon="devicon-apache-plain"></Skill>
-          <Skill name="Wordpress" icon="devicon-wordpress-plain"></Skill>
-          <Skill name="SASS" icon="devicon-sass-original"></Skill>
-          <Skill name="Webpack" icon="devicon-webpack-plain"></Skill>
-          <Skill name="NodeJS" icon="devicon-nodejs-plain"></Skill>
-          <Skill name="Docker" icon="devicon-docker-plain"></Skill>
-          <Skill name="DigitalOcean" icon="devicon-digitalocean-plain"></Skill>
-          <Skill name="SSH" icon="devicon-ssh-original"></Skill>
-          <Skill name="Vagrant" icon="devicon-vagrant-plain"></Skill>
-        </div>
 
       </div>
 

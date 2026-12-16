@@ -25,6 +25,14 @@ export default function portfolio() {
         </Project>
 
         <Project
+          title="Sonnet.ca"
+          description="Sonnet.ca is a Canadian insurance company that sells home and auto insurance"
+          tech="AEM, Java, TypeScript, SCSS"
+          previewlink="https://www.sonnet.ca/"
+        >
+        </Project>
+
+        <Project
           title="Economical.com"
           description="Economical.com is a Canadian insurance company that sells home and auto insurance"
           tech="AEM, Java, TypeScript, SCSS"
